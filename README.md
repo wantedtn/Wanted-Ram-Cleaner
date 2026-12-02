@@ -4,7 +4,9 @@
 
 Wanted RAM Cleaner is a free, lightweight Windows app that frees up RAM in one click, or automatically when memory usage gets too high.
 
-![Wanted RAM Cleaner](docs/screenshot.png)
+![Wanted RAM Cleaner](<img width="1080" height="514" alt="Screenshot 2026-12-02 140244" src="https://github.com/user-attachments/assets/0a66efc5-5a73-4488-a60c-46253fa4ea58" /><img width="1080" height="514" alt="Screenshot 2026-12-02 140326" src="https://github.com/user-attachments/assets/b7a7def4-bf77-4a27-9895-a540c656e418" />
+<img width="1080" height="514" alt="Screenshot 2026-12-02 140301" src="https://github.com/user-attachments/assets/4b60b962-15fb-4494-a7b6-9d98764bb001" />
+)
 
 ## Features
 
