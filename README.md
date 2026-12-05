@@ -7,6 +7,8 @@
 Track your memory in real time, clean RAM whenever you need it, and automate cleaning when memory usage reaches your chosen threshold — all from one simple, modern interface.
 
 **Part of the Wanted software family**, alongside Wanted Optimizer Pro and Wanted Uninstaller Pro.
+
+
 <img width="1080" height="508" alt="image" src="https://github.com/user-attachments/assets/07241b87-7fb2-4318-927f-b836e55da93d" />
 
 ---
