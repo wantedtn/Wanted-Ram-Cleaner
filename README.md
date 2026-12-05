@@ -7,6 +7,16 @@
 Track your memory in real time, clean RAM whenever you need it, and automate cleaning when memory usage reaches your chosen threshold — all from one simple, modern interface.
 
 **Part of the Wanted software family**, alongside Wanted Optimizer Pro and Wanted Uninstaller Pro.
+## 🚀 Explore the Wanted Family
+
+<p align="center">
+  <a href="https://github.com/wantedtn/Wanted-Optimizer-Pro">
+    <img src="https://img.shields.io/badge/⚡_CHECK_OUT-Wanted_Optimizer_Pro-1677FF?style=for-the-badge" alt="Check out Wanted Optimizer Pro">
+  </a>
+  <a href="https://github.com/wantedtn/Wanted-Uninstaller-Pro">
+    <img src="https://img.shields.io/badge/🗑️_CHECK_OUT-Wanted_Uninstaller_Pro-FF334F?style=for-the-badge" alt="Check out Wanted Uninstaller Pro">
+  </a>
+</p>
 
 
 <img width="1080" height="508" alt="image" src="https://github.com/user-attachments/assets/07241b87-7fb2-4318-927f-b836e55da93d" />
@@ -91,16 +101,6 @@ Your feedback helps improve Wanted RAM Cleaner.
 
 ---
 
-## 🚀 Explore the Wanted Family
-
-<p align="center">
-  <a href="https://github.com/wantedtn/Wanted-Optimizer-Pro">
-    <img src="https://img.shields.io/badge/⚡_CHECK_OUT-Wanted_Optimizer_Pro-1677FF?style=for-the-badge" alt="Check out Wanted Optimizer Pro">
-  </a>
-  <a href="https://github.com/wantedtn/Wanted-Uninstaller-Pro">
-    <img src="https://img.shields.io/badge/🗑️_CHECK_OUT-Wanted_Uninstaller_Pro-FF334F?style=for-the-badge" alt="Check out Wanted Uninstaller Pro">
-  </a>
-</p>
 
 ## 📥 Download
 
