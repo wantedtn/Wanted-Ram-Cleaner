@@ -14,6 +14,9 @@ Track your memory in real time, clean RAM whenever you need it, and automate cle
   <a href="https://github.com/wantedtn/Wanted-Uninstaller-Pro">
     <img src="https://img.shields.io/badge/🗑️_CHECK_OUT-Wanted_Uninstaller_Pro-FF334F?style=for-the-badge" alt="Check out Wanted Uninstaller Pro">
   </a>
+  <a href="https://github.com/wantedtn/Wanted-Download-Manager">
+  <img src="https://img.shields.io/badge/📥_CHECK_OUT-Wanted_Download_Manager-D6A000?style=for-the-badge" alt="Check out Wanted Download Manager">
+</a>
 </p>
 
 
