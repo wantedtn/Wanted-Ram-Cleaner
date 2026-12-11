@@ -1,165 +1,117 @@
-# 📥 Wanted Download Manager
+### Free Your Memory. Keep Your PC Running Smoothly.
 
-### Download Faster. Stay Organized. Keep Gaming.
+**Wanted RAM Cleaner** is a lightweight Windows memory management utility designed to help you monitor RAM usage and free up memory with a single click.
 
-**Wanted Download Manager** is a free, open-source Windows download manager designed to accelerate downloads, simplify file management, and give you more control over your downloads.
+Track your memory in real time, clean RAM whenever you need it, and automate cleaning when memory usage reaches your chosen threshold — all from one simple, modern interface.
 
-Download with up to 16 connections, pause and resume anytime, manage torrents and video downloads, integrate with your browser, and automatically adapt download speeds while you're gaming.
-
-**Part of the Wanted software family**, alongside Wanted Optimizer Pro, Wanted Uninstaller Pro, and Wanted RAM Cleaner.
-
+**Part of the Wanted software family**, alongside Wanted Optimizer Pro and Wanted Uninstaller Pro.
 ## 🚀 Explore the Wanted Family
 
 <p align="center">
   <a href="https://github.com/wantedtn/Wanted-Optimizer-Pro">
-    <img src="https://img.shields.io/badge/⚡_CHECK_OUT-Wanted_Optimizer_Pro-1677FF?style=for-the-badge" alt="Wanted Optimizer Pro">
+    <img src="https://img.shields.io/badge/⚡_CHECK_OUT-Wanted_Optimizer_Pro-1677FF?style=for-the-badge" alt="Check out Wanted Optimizer Pro">
   </a>
   <a href="https://github.com/wantedtn/Wanted-Uninstaller-Pro">
-    <img src="https://img.shields.io/badge/🗑️_CHECK_OUT-Wanted_Uninstaller_Pro-FF334F?style=for-the-badge" alt="Wanted Uninstaller Pro">
-  </a>
-  <a href="https://github.com/wantedtn/Wanted-Ram-Cleaner">
-    <img src="https://img.shields.io/badge/🧹_CHECK_OUT-Wanted_RAM_Cleaner-20A464?style=for-the-badge" alt="Wanted RAM Cleaner">
+    <img src="https://img.shields.io/badge/🗑️_CHECK_OUT-Wanted_Uninstaller_Pro-FF334F?style=for-the-badge" alt="Check out Wanted Uninstaller Pro">
   </a>
 </p>
 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/5d514eb9-0129-40e6-ad1b-7e2eb01ba130" />
 
+<img width="1080" height="508" alt="image" src="https://github.com/user-attachments/assets/07241b87-7fb2-4318-927f-b836e55da93d" />
 
 ---
 
 ## ✨ Features
 
-### ⚡ Faster Downloads
+### 📊 Real-Time RAM Monitoring
 
-- Up to **16 simultaneous connections per download**.
-- Split files into multiple parts for accelerated downloading.
-- Pause and resume downloads, even after restarting your PC.
-- Automatic retries with adaptive fallback.
-- Dynamic download splitting.
-- Remembered connection limits for individual websites.
+- Monitor RAM usage with a live memory indicator.
+- View used, available and total memory.
+- Track memory usage with a live graph covering the last 60 seconds.
+- See memory changes directly from the dashboard.
 
-### 🎮 Gaming Mode
+### 🧹 One-Click RAM Cleaning
 
-- Automatically slow down or pause downloads while selected games or full-screen applications are running.
-- Restore full download speed when gaming ends.
-- Optional speed limits while actively using your PC.
+- Free up memory with the **Clean Now** button.
+- Display memory usage before and after cleaning.
+- Show how much memory was freed.
+- View updated RAM statistics immediately after cleaning.
 
-### 📂 Smart Download Management
+### ⚡ Automatic RAM Cleaning
 
-- Automatic categories for Videos, Music, Documents, Programs, Archives, Images, and Other.
-- Custom download queues and concurrency limits.
-- Search and filter downloads by status.
-- Live download speed graph.
-- Scheduled downloads.
-- Optional automatic sleep or shutdown after downloads finish.
+- Automatically clean memory when RAM usage reaches your chosen threshold.
+- Adjustable threshold from 50% to 95%.
+- 60-second cooldown after each cleaning operation to prevent repeated cleaning.
 
-### 🌐 Browser Integration
+### 📜 Cleaning History
 
-- Supports Chrome, Edge, Firefox, Brave, Opera, Opera GX, Vivaldi, Yandex, Whale, and more.
-- Automatically capture supported downloads.
-- Download all supported files from a webpage.
-- Browser context-menu integration.
-- Prevent duplicate downloads.
-- Automatic browser fallback if the application does not respond.
+- View previous cleaning operations.
+- See the time of each operation.
+- Compare RAM availability before and after cleaning.
+- Track how much memory was freed.
 
-### 🎬 Video Downloads
+### ⚙️ Settings
 
-- Download videos using page URLs or browser integration.
-- Choose available video quality and frame rates.
-- Select audio language and subtitles.
-- Support for HDR and available video options.
-- Download selected video portions.
-- Powered by **yt-dlp and FFmpeg**.
+- Launch automatically when Windows starts.
+- Start minimized to the taskbar.
+- Configure your automatic cleaning threshold.
 
-### 🧲 Torrents & Magnet Links
+### 🔒 Lightweight and Privacy-Focused
 
-- Open magnet links and `.torrent` files.
-- Choose which files to download.
-- View peers and trackers.
-- Configure upload limits and listening port.
-- Customize seeding rules and encryption options.
-
-### 🛡️ Security & Verification
-
-- Microsoft Defender scanning for completed programs and archives.
-- Archive integrity testing.
-- SHA-256, SHA-1, SHA-512, and MD5 checksum verification.
-- Connection diagnostics for DNS, proxies, VPNs, and firewalls.
-- Prevent opening files marked as threats from the application.
-
-### 🛠️ Advanced Features
-
-- Custom website rules for folders, speeds, connections, proxies, filenames, and headers.
-- Local download statistics and 30-day charts.
-- Import download lists from Internet Download Manager.
-- Command-line interface.
-- Optional localhost API with token authentication.
-- MCP server integration for supported AI assistants.
-
-### 🌍 Languages & Accessibility
-
-- English, French, and Arabic.
-- Full right-to-left Arabic interface.
-- Keyboard navigation and screen-reader support.
-- Windows text-size and contrast support.
-- Compact system-tray download window.
+- No account required.
+- No advertisements.
+- No telemetry.
+- Settings and cleaning history are stored locally.
+- Protected system processes are skipped.
 
 ---
 
 ## 💻 How It Works
 
-Wanted Download Manager uses multiple connections and download splitting to accelerate supported downloads.
+Wanted RAM Cleaner uses standard Windows memory management functions to trim working sets of processes it is permitted to manage.
 
-It integrates with supported browsers to capture downloads and uses dedicated tools for video and torrent management.
+With administrator permissions, it can also perform additional system-wide memory cleanup operations.
 
-Gaming Mode can automatically adjust download activity when selected games or full-screen applications are running.
+Windows may reload memory pages when applications need them again, so cleaning does not guarantee permanent performance improvements.
 
 ---
 
 ## 💻 System Requirements
 
-- Windows 10 (version 1809 or later).
-- Windows 11.
+- Windows 10 or Windows 11.
 - 64-bit Windows.
-- No administrator permissions required for normal installation.
+- Administrator permissions for additional system-wide cleaning operations.
 
 ---
 
-## 🔒 Privacy & Updates
+## ⚠️ Important Notes
 
-- No account required.
-- No advertisements.
-- Download list and settings stored locally.
-- Built-in update center.
-- SHA-256 verification for application updates.
-- Updates preserve your settings and download list.
+Wanted RAM Cleaner is currently not code-signed. Windows may display a security warning when running the installer. Always verify that you downloaded the application from the official GitHub repository.
 
 ---
 
 ## 🐛 Found a Bug?
 
-Your feedback helps improve Wanted Download Manager.
+Your feedback helps improve Wanted RAM Cleaner.
 
-- [Report a Bug](https://github.com/wantedtn/Wanted-Download-Manager/issues)
-- [Request a Feature](https://github.com/wantedtn/Wanted-Download-Manager/issues)
+- [Report a Bug on GitHub](https://github.com/wantedtn/Wanted-Ram-Cleaner/issues)
 - Visit the official repository for updates and project information.
 
 ---
 
+
 ## 📥 Download
 
-<p align="center">
-  <a href="https://github.com/wantedtn/Wanted-Download-Manager/releases">
-    <img src="https://img.shields.io/badge/DOWNLOAD-LATEST_RELEASE-20A464?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release">
-  </a>
-</p>
+<a href="https://github.com/wantedtn/Wanted-Ram-Cleaner/releases">
+  <img src="https://img.shields.io/badge/DOWNLOAD-LATEST_RELEASE-20A464?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release">
+</a>
 
-Download the latest version from the official GitHub Releases page or use the application's built-in **Update Center**.
+Download the latest version from the official GitHub Releases page.
 
 ---
 
 <p align="center">
   **WANTED SOFTWARE**
-  
+  <br>
   One Family. More Control. Better Windows Experience.
-</p>
+</p>\
