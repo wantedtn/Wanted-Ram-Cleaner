@@ -1,120 +1,190 @@
-### Free Your Memory. Keep Your PC Running Smoothly.
+# 💾 Wanted RAM Cleaner
+<img width="1920" height="1080" alt="Untitled-4" src="https://github.com/user-attachments/assets/912d6395-2589-4a4e-a00e-183af7b27117" />
 
-**Wanted RAM Cleaner** is a lightweight Windows memory management utility designed to help you monitor RAM usage and free up memory with a single click.
+### Free Up Memory. Improve Memory Management. Stay in Control.
 
-Track your memory in real time, clean RAM whenever you need it, and automate cleaning when memory usage reaches your chosen threshold — all from one simple, modern interface.
+**Wanted RAM Cleaner** is a free, lightweight Windows application designed to free up memory with one click or automatically when RAM usage reaches a level you choose.
 
-**Part of the Wanted software family**, alongside Wanted Optimizer Pro and Wanted Uninstaller Pro.
+Monitor memory usage in real time, review cleaning history and manage automatic cleaning from a modern, simple interface.
+
+**Part of the Wanted software family**, alongside Wanted Optimizer Pro, Wanted Uninstaller Pro and Wanted Download Manager.
+
 ## 🚀 Explore the Wanted Family
 
 <p align="center">
-  <a href="https://github.com/wantedtn/Wanted-Optimizer-Pro">
-    <img src="https://img.shields.io/badge/⚡_CHECK_OUT-Wanted_Optimizer_Pro-1677FF?style=for-the-badge" alt="Check out Wanted Optimizer Pro">
-  </a>
-  <a href="https://github.com/wantedtn/Wanted-Uninstaller-Pro">
-    <img src="https://img.shields.io/badge/🗑️_CHECK_OUT-Wanted_Uninstaller_Pro-FF334F?style=for-the-badge" alt="Check out Wanted Uninstaller Pro">
-  </a>
-  <a href="https://github.com/wantedtn/Wanted-Download-Manager">
-  <img src="https://img.shields.io/badge/📥_CHECK_OUT-Wanted_Download_Manager-D6A000?style=for-the-badge" alt="Check out Wanted Download Manager">
-</a>
+  <a href="https://github.com/wantedtn/Wanted-Optimizer-Pro"><img src="https://img.shields.io/badge/⚡_CHECK_OUT-Wanted_Optimizer_Pro-1677FF?style=for-the-badge" alt="Wanted Optimizer Pro"></a>
+  <a href="https://github.com/wantedtn/Wanted-Uninstaller-Pro"><img src="https://img.shields.io/badge/🗑️_CHECK_OUT-Wanted_Uninstaller_Pro-FF334F?style=for-the-badge" alt="Wanted Uninstaller Pro"></a>
+  <a href="https://github.com/wantedtn/Wanted-Download-Manager"><img src="https://img.shields.io/badge/📥_CHECK_OUT-Wanted_Download_Manager-D6A000?style=for-the-badge" alt="Wanted Download Manager"></a>
 </p>
 
-
-<img width="1080" height="508" alt="image" src="https://github.com/user-attachments/assets/07241b87-7fb2-4318-927f-b836e55da93d" />
+<p align="center">
+  <img src="docs/screenshot.png" width="960" alt="Wanted RAM Cleaner">
+</p>
 
 ---
 
 ## ✨ Features
 
-### 📊 Real-Time RAM Monitoring
-
-- Monitor RAM usage with a live memory indicator.
-- View used, available and total memory.
-- Track memory usage with a live graph covering the last 60 seconds.
-- See memory changes directly from the dashboard.
-
 ### 🧹 One-Click RAM Cleaning
 
-- Free up memory with the **Clean Now** button.
-- Display memory usage before and after cleaning.
-- Show how much memory was freed.
-- View updated RAM statistics immediately after cleaning.
+- Free up memory with a single click.
+- See exactly how much memory was recovered.
+- View results such as **Freed 4.2 GB**.
+- Check memory usage before and after cleaning.
 
-### ⚡ Automatic RAM Cleaning
+### ⚡ Automatic Memory Cleaning
 
 - Automatically clean memory when RAM usage reaches your chosen threshold.
-- Adjustable threshold from 50% to 95%.
-- 60-second cooldown after each cleaning operation to prevent repeated cleaning.
+- Configure the trigger from **50% to 95%**.
+- Includes a 60-second cooldown after each cleaning operation.
+- Prevents repeated cleaning loops.
+
+### 📊 Live Performance Monitoring
+
+- Monitor RAM usage in real time.
+- View used, free and total memory.
+- Follow memory usage through a live 60-second graph.
+- Keep track of your system's available memory.
 
 ### 📜 Cleaning History
 
-- View previous cleaning operations.
-- See the time of each operation.
-- Compare RAM availability before and after cleaning.
-- Track how much memory was freed.
+- Review every cleaning operation.
+- See the time of each clean.
+- Compare memory usage before and after.
+- See exactly how much memory was freed.
 
-### ⚙️ Settings
+### 🖥️ System Tray Integration
 
-- Launch automatically when Windows starts.
-- Start minimized to the taskbar.
-- Configure your automatic cleaning threshold.
+- Hover over the tray icon to see RAM usage.
+- Click to open the application.
+- Right-click for quick access to:
+  - Clean now
+  - Auto clean
+  - Exit
 
-### 🔒 Lightweight and Privacy-Focused
+### 🎨 Modern Interface
+
+- Clean, modern Windows interface.
+- Light and dark modes.
+- Match Windows theme automatically.
+- Separate Settings window and convenient controls.
+
+### 🔄 Built-in Update Center
+
+- Automatically check for new releases.
+- Check for updates manually.
+- Download and install updates from the application.
+- Verify installer downloads using SHA-256.
+- Keep settings and cleaning history after updates.
+
+### ⚙️ Startup Options
+
+- Launch automatically with Windows.
+- Start minimized to the system tray.
+- Manage startup behavior from Settings.
+
+### 🔒 Free & Private
 
 - No account required.
 - No advertisements.
 - No telemetry.
-- Settings and cleaning history are stored locally.
-- Protected system processes are skipped.
+- Settings and history remain on your PC.
 
 ---
 
-## 💻 How It Works
+## 📥 Download & Install
 
-Wanted RAM Cleaner uses standard Windows memory management functions to trim working sets of processes it is permitted to manage.
+<a href="https://github.com/wantedtn/Wanted-Ram-Cleaner/releases/latest">
+  <img src="https://img.shields.io/badge/DOWNLOAD-LATEST_RELEASE-1677FF?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release">
+</a>
 
-With administrator permissions, it can also perform additional system-wide memory cleanup operations.
+1. Open the [latest GitHub Release](https://github.com/wantedtn/Wanted-Ram-Cleaner/releases/latest).
+2. Download `WantedRamCleaner-Setup-X.Y.Z.exe`.
+3. Run the installer and follow the instructions.
+4. Start Wanted RAM Cleaner and click **Yes** when Windows requests administrator permissions for the full cleaning functionality.
 
-Windows may reload memory pages when applications need them again, so cleaning does not guarantee permanent performance improvements.
+The application installs for your Windows account only, under:
+
+`%LocalAppData%\Programs\Wanted RAM Cleaner`
+
+No separate .NET download is required.
+
+**To uninstall:** Settings → Apps → Installed apps → Wanted RAM Cleaner → Uninstall.
+
+### ⚠️ Windows Protection Notice
+
+The application is not code-signed yet, so Windows may display a warning when you first run it.
+
+- **Windows SmartScreen:** If you see "Windows protected your PC", click **More info → Run anyway** after verifying that you downloaded the installer from the official release page.
+- **Smart App Control:** This Windows security feature may block unsigned applications.
+
+---
+
+## 🔄 Updates
+
+Wanted RAM Cleaner checks GitHub for new releases approximately 10 seconds after startup, then every 6 hours while running.
+
+- The update icon indicates the current update status.
+- Open **Updates** to check for a new release.
+- Select **Download** to download the installer.
+- Select **Restart & install** to install the update.
+
+Every downloaded installer is checked against the SHA-256 value published with the release. A file that does not match is deleted and never executed.
+
+Your settings, cleaning history and startup preferences are preserved.
+
+Nothing is downloaded or installed until you choose to proceed.
+
+---
+
+## ⚙️ How It Works
+
+Wanted RAM Cleaner uses standard Windows memory-management functions:
+
+- Uses `EmptyWorkingSet` to trim the working set of processes it is allowed to access.
+- Protected and system processes are skipped.
+- With administrator permissions, it also performs system-wide working-set cleanup and purges the standby list using `NtSetSystemInformation`.
+
+The application measures available memory before and after cleaning and displays the amount recovered.
+
+Programs continue working normally. Windows can reload memory when applications need it again.
 
 ---
 
 ## 💻 System Requirements
 
-- Windows 10 or Windows 11.
+- Windows 10 version 1809 or later.
+- Windows 11.
 - 64-bit Windows.
-- Administrator permissions for additional system-wide cleaning operations.
+- Microsoft Edge WebView2 Runtime.
+
+WebView2 is included in Windows 11 and in up-to-date Windows 10 installations.
 
 ---
 
-## ⚠️ Important Notes
+## 🔒 Privacy
 
-Wanted RAM Cleaner is currently not code-signed. Windows may display a security warning when running the installer. Always verify that you downloaded the application from the official GitHub repository.
+- No account, advertisements or telemetry.
+- The automatic internet request is the GitHub Releases update check.
+- Installers are downloaded only when you choose to update.
+- Settings and history are stored locally at:
+
+`%LocalAppData%\WantedRamCleaner\`
 
 ---
 
-## 🐛 Found a Bug?
+## 🐛 Help & Feedback
 
 Your feedback helps improve Wanted RAM Cleaner.
 
-- [Report a Bug on GitHub](https://github.com/wantedtn/Wanted-Ram-Cleaner/issues)
-- Visit the official repository for updates and project information.
+- [Report a Bug](https://github.com/wantedtn/Wanted-Ram-Cleaner/issues)
+- [Join our Discord](https://discord.gg/vMVzVm5b56)
 
----
-
-
-## 📥 Download
-
-<a href="https://github.com/wantedtn/Wanted-Ram-Cleaner/releases">
-  <img src="https://img.shields.io/badge/DOWNLOAD-LATEST_RELEASE-20A464?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release">
-</a>
-
-Download the latest version from the official GitHub Releases page.
+If the application helps you, you can also support development through the **Support** button inside the app.
 
 ---
 
 <p align="center">
-  **WANTED SOFTWARE**
-  <br>
+  <strong>WANTED SOFTWARE</strong><br>
   One Family. More Control. Better Windows Experience.
-</p>\
+</p>
