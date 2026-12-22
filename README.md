@@ -1,13 +1,14 @@
 # 💾 Wanted RAM Cleaner
-<img width="1920" height="1080" alt="Untitled-4" src="https://github.com/user-attachments/assets/912d6395-2589-4a4e-a00e-183af7b27117" />
+<img width="1600" height="1540" alt="features" src="https://github.com/user-attachments/assets/0ba53fc6-f661-4e40-8b99-db9c7fd2ec83" />
+
 
 ### Free Up Memory. Improve Memory Management. Stay in Control.
 
 **Wanted RAM Cleaner** is a free, lightweight Windows application designed to free up memory with one click or automatically when RAM usage reaches a level you choose.
 
-Monitor memory usage in real time, review cleaning history and manage automatic cleaning from a modern, simple interface.
+Monitor memory usage in real time, review cleaning history, manage startup applications, identify memory-heavy apps and control automatic cleaning from a modern, simple interface.
 
-**Part of the Wanted software family**, alongside Wanted Optimizer Pro, Wanted Uninstaller Pro and Wanted Download Manager.
+**Part of the Wanted software family**, alongside Wanted Optimizer Pro, Wanted Uninstaller Pro, Wanted Download Manager and Wanted Footstep Enhancer.
 
 ## 🚀 Explore the Wanted Family
 
@@ -15,6 +16,7 @@ Monitor memory usage in real time, review cleaning history and manage automatic 
   <a href="https://github.com/wantedtn/Wanted-Optimizer-Pro"><img src="https://img.shields.io/badge/⚡_CHECK_OUT-Wanted_Optimizer_Pro-1677FF?style=for-the-badge" alt="Wanted Optimizer Pro"></a>
   <a href="https://github.com/wantedtn/Wanted-Uninstaller-Pro"><img src="https://img.shields.io/badge/🗑️_CHECK_OUT-Wanted_Uninstaller_Pro-FF334F?style=for-the-badge" alt="Wanted Uninstaller Pro"></a>
   <a href="https://github.com/wantedtn/Wanted-Download-Manager"><img src="https://img.shields.io/badge/📥_CHECK_OUT-Wanted_Download_Manager-D6A000?style=for-the-badge" alt="Wanted Download Manager"></a>
+  <a href="https://github.com/wantedtn/Wanted-Footstep-Enhancer"><img src="https://img.shields.io/badge/🎧_CHECK_OUT-Wanted_Footstep_Enhancer-8B5CF6?style=for-the-badge" alt="Wanted Footstep Enhancer"></a>
 </p>
 
 <p align="center">
@@ -52,6 +54,20 @@ Monitor memory usage in real time, review cleaning history and manage automatic 
 - See the time of each clean.
 - Compare memory usage before and after.
 - See exactly how much memory was freed.
+
+### 🚀 Startup Apps Manager
+
+- View applications configured to launch with Windows.
+- Enable or disable startup applications.
+- Manage which applications launch automatically.
+- Control startup behavior from one place.
+
+### 🔍 Heavy Apps
+
+- Identify the **10 applications using the most RAM**.
+- See how much memory each application consumes.
+- Quickly identify memory-heavy applications.
+- Close selected applications directly.
 
 ### 🖥️ System Tray Integration
 
