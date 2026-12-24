@@ -12,16 +12,9 @@ Monitor memory usage in real time, review cleaning history, manage startup appli
 
 ## 🚀 Explore the Wanted Family
 
-<p align="center">
-  <a href="https://github.com/wantedtn/Wanted-Optimizer-Pro"><img src="https://img.shields.io/badge/⚡_CHECK_OUT-Wanted_Optimizer_Pro-1677FF?style=for-the-badge" alt="Wanted Optimizer Pro"></a>
-  <a href="https://github.com/wantedtn/Wanted-Uninstaller-Pro"><img src="https://img.shields.io/badge/🗑️_CHECK_OUT-Wanted_Uninstaller_Pro-FF334F?style=for-the-badge" alt="Wanted Uninstaller Pro"></a>
-  <a href="https://github.com/wantedtn/Wanted-Download-Manager"><img src="https://img.shields.io/badge/📥_CHECK_OUT-Wanted_Download_Manager-D6A000?style=for-the-badge" alt="Wanted Download Manager"></a>
-  <a href="https://github.com/wantedtn/Wanted-Footstep-Enhancer"><img src="https://img.shields.io/badge/🎧_CHECK_OUT-Wanted_Footstep_Enhancer-8B5CF6?style=for-the-badge" alt="Wanted Footstep Enhancer"></a>
-</p>
-
-<p align="center">
-  <img src="docs/screenshot.png" width="960" alt="Wanted RAM Cleaner">
-</p>
+<a href="https://wantedapps.pages.dev/" target="_blank">
+  <img width="2560" height="1280" alt="Wanted Apps" src="https://github.com/user-attachments/assets/9feb3462-fb9b-453c-bf80-c852af9750d8" />
+</a>
 
 ---
 
