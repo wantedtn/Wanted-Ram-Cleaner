@@ -1,5 +1,5 @@
 # 💾 Wanted RAM Cleaner
-<img width="1600" height="1540" alt="features" src="https://github.com/user-attachments/assets/0ba53fc6-f661-4e40-8b99-db9c7fd2ec83" />
+<img width="1600" height="2140" alt="ram" src="https://github.com/user-attachments/assets/69bfcb14-5211-4091-8251-ff9e2a812e60" />
 
 
 ### Free Up Memory. Improve Memory Management. Stay in Control.
